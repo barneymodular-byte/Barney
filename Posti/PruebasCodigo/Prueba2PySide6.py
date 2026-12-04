@@ -2,6 +2,8 @@ import sys
 from PySide6.QtWidgets import QApplication, QPushButton, QWidget, QMainWindow
 from PySide6.QtCore import QSize, Qt
 
+
+#prueba de boton e interruptor en aplicacion
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()

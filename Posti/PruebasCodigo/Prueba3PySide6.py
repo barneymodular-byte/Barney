@@ -2,6 +2,8 @@ import sys
 from PySide6.QtWidgets import (QApplication, QPushButton, QWidget, QMainWindow, QVBoxLayout, QLineEdit, QLabel)
 from PySide6.QtCore import QSize, Qt
 
+#prueba de layout en la aplicacion
+
 class MainWindow(QMainWindow):
     def __init__(self):
         super().__init__()
